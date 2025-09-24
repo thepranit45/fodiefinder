@@ -1,0 +1,7 @@
+<h1>Restaurants</h1>
+<a href="{% url 'add_restaurant' %}">Add Restaurant</a>
+<ul>
+{% for r in restaurants %}
+  <li><a href="{% url 'restaurant_detail' r.pk %}">{{ r.name }}</a></li>
+{% endfor %}
+</ul>
